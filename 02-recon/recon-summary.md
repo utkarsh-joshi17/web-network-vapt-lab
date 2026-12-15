@@ -93,7 +93,7 @@ These are leads based on service versions. None are confirmed vulnerabilities ye
 - VNC authentication (5900)
 
 ## Evidence
-Screenshots are in `screenshots/`. Raw scan output files are in this folder.
+Screenshots are in this folder (`02-recon/`). Raw scan output files are listed below..
 
 ## Notes
 - The target IP was re-checked at the start of each session because DHCP can reassign it after a reboot.
